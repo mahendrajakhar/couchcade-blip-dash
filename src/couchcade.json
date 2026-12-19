@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "dev.couchcade.blipdash",
+  "name": "Blip Dash",
+  "type": "game",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "author": "Couchcade",
+  "license": "MIT",
+  "input": ["dpad", "ok", "back"],
+  "players": "1",
+  "net": [],
+  "maxSaveKb": 16,
+  "accent": "#C6FF3D",
+  "glyph": "⚡",
+  "description": "Switch lanes, dodge glitch blocks, grab coins. It only gets faster."
+}
